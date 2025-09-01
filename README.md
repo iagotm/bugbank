@@ -17,7 +17,7 @@ _Bug Bank_ foi pensado para que você pratique planejamento de testes e automaç
 para baixar o projeto faça o clone desse repositório com o comando.
 
 ```bash
-  git clone https://github.com/jhonatasmatos/bugbank.git
+  git clone https://github.com/iagotm/bugbank.git
 ```
 
 Agora acesse a pasta do projeto e digite o comando abaixo para baixar e atualizar as depêndencias do projeto.
